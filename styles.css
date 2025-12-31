@@ -1,2 +1,7 @@
 
 /* Your CSS Code here. */
+nan{
+	display:flex;
+	align-items:"center";
+	justify-content:"center"
+}
